@@ -60,9 +60,9 @@ Datum: 01.11.2019
        • Weitere Lernerfolge: 
        • Das Hochladen von Dateien auf Wiki und im Issue bei GitHub funktionierte nicht so wie es hätte sein sollen
 
-        Quellen:
-        https://www.mediaevent.de/javascript/arrow-function.html
-        https://wiki.selfhtml.org/wiki/JavaScript/Objekte/String/concat
+Quellen:
+https://www.mediaevent.de/javascript/arrow-function.html
+https://wiki.selfhtml.org/wiki/JavaScript/Objekte/String/concat
 
 
 
