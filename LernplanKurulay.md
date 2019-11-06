@@ -1,6 +1,7 @@
 Lernplan_GDW
 
 Datum: 18.10.2019
+
       • Ziel:
         Aufgabenblatt 1, einfache Ausgabe auf der Konsole, Variable und Konstante definieren und ausgeben, Eingabe 
         von Benutzer über die Tastatur, zufällige Zahl berechnen, eine Berechnung in eine Funktion packen
@@ -23,6 +24,7 @@ Quellen: https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_O
 https://wiki.selfhtml.org/wiki/JavaScript/Tutorials/Zufallszahlen
 
 Datum 30.10.2019
+
       • Ziel:
       • Array anlegen, Array Größe abfragen, das letzte Element im Array angeben
       • Ein Objekt anlegen und verschiedene Objekteigenschaften definieren
