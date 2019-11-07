@@ -6,7 +6,4 @@
 
 
 ## Hilal Kurulay:
-* https://th-koeln.sciebo.de/f/372486839
-
-
-https://th-koeln.sciebo.de/apps/files/?dir=/&fileid=372468787
+* https://th-koeln.sciebo.de/s/pqS0I69ytbdMyKX
