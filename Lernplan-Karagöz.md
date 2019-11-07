@@ -5,11 +5,13 @@ Bis zum 14.10.2019
 -	Ersten Überblick von Aufgabeblatt 1 verschaffen
 
 
+
 Beurteilung/Bewertung der Ziele und Arbeitsweise:
 
 - Da ich mir zu Beginn einen ersten Überblick davon verschaffen habe was zu tun ist, konnte ich mir das in       meinem Zeitplan gut einkalkulieren
 
 - Habe ganz einfach angefangen indem ich zu Beginn die Vorlesungsfolien nachgearbeitet habe, somit viel es mir leichter in das Thema Node.js und Javascript reinzukommen 
+
 
 
 
@@ -22,6 +24,7 @@ Bis zum 21.20.2019
 	-  nach Erklärungen/Beispiele für die Aufgabenstellung auf Google suchen und erarbeiten
 	-  Bei Bedarf Freunde mir Erfahrung nachfragen
 	-  Übungsblatt 1 abschließen
+
 
 
 
@@ -43,6 +46,7 @@ Beurteilung/Bewertung der Ziele und Arbeitsweise:
 
 
 
+
 Ziele:
 Bis zum 28.10.2019
 -	Zunächst die Erklärungen auf dem Arbeitsblatt durchlesen
@@ -50,6 +54,7 @@ Bis zum 28.10.2019
 -	Falls nötig im Internet nach weiteren Informationen und ggf. Beispielen suchen
 -	Bei Bedarf bei Freunden mit Erfahrung nachfragen
 -	Blatt 2 abschließen
+
 
 
 Beurteilung/Bewertung der Ziele und Arbeitsweise:
@@ -75,6 +80,7 @@ Ziele:
 04.11.2019
 -	Verstehen was JSON ist, wie und wofür es genutzt wird
 -	Blatt 3 abschließen
+
 
 
 Beurteilung/Bewertung der Ziele und Arbeitsweise:
