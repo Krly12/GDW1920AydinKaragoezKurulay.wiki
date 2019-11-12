@@ -19,7 +19,7 @@ _Projektidee Karagöz_:
 
 
 
-_Projektidee Aydin:_
+_Projektidee Aydin:
 
 
 
