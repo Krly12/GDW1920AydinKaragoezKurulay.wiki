@@ -19,17 +19,15 @@ _Projektidee Karagöz_:
 
 
 
-_Projektidee Aydin:
+_Projektidee Aydin: 
+Matthias sucht ein passenden Paketshop
+
+Matthias shoppt sehr gerne Online. Er bestellt mindestens fünf mal die Woche und dies von sehr unterschiedlichen Online-shops mit unterschiedlichen Lieferfirmen. Doch langsam und sicher macht ihm die Paket-Retouren echt zu schaffen. Die endlose Fahrerei von einem Paket-shop zum nächsten, dies ist ja auch sehr Zeitaufwendig und nervenbelastend wenn diese dann auch nicht immer von morgens bis abends geöffnet haben. Dadurch da er es nicht immer zu den Zeiten schafft, die Pakete zurück zuschicken und diese dann erstmal liegen bleiben, kommt es immer öfter zu Mahnungen und Zahlungsanforderungen der Ware. Matthias hat es satt für Mahnungen zu zahlen und immer wieder zu schauen ob der jeweilige Paketshop geöffnet hat. Er sucht nach einer App die ihm und seinem Shopping Wahn das Leben erleichtert.
 
 
 
 
 
-
-
-_Endgültige Projektidee_:
-
-Jan geht gerne zum Sport im Fitnessstudio Flexx und hat sich seit langem vorgenommen an Kursen teilzunehmen. Er interessiert sich sehr für die angebotenen Kurse, doch es gibt viele unterschiedliche, die an unterschiedlichen Uhrzeiten und unterschiedlichen Orten anboten werden. Sein ist es, das er schon oft an den Kursen teilnehmen wollte aber die Kursräume so überfüllt waren, das er sich dagegen entschieden hat. Dies ist sehr ärgerlich. Jan ist sehr oft unterwegs und kann eigentlich auch in anderen Studios an den Kursen teilnehmen, doch er geht sehr stark davon aus, das die Kurse in diesen Studios auch sehr oft überfüllt sind. Somit sucht er nach einem Server der ihm anzeigt wieviele an welchen Kursen teilnehmen können und er sich online bzw. in der App für den Kurs anmelden kann, somit könnte er sich einen Platz im Kursraum sichern und könnte auch ohne Probleme Kurse in anderen Studios belegen.
 
 
 
