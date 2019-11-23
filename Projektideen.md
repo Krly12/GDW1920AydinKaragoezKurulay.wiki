@@ -6,6 +6,7 @@ Lösung: Es bietet sich als Lösung für dieses Problem folgendes vor: Es wird e
 
 
 _Projektidee Karagöz_:
+
 Jan konnte sich überwinden und hat sich vorgenommen mit Sport zu beginnen. Dafür möchte er sich gerne im Fitnessstudio anmelden. Er sucht im Internet nach Fitnessstudios in seiner Nähe und vergleicht diese nach den Preisen, Öffnungszeiten, der Entfernung und den angebotenen Kursen. Da Jan noch kaum Sport getrieben hat, ist er sehr unerfahren und möchte sich noch darüber informieren, wofür die einzelnen Fitnessgeräte gedacht sind und wie nützlich Zusatzangebote wie Kurse, Sauna, Sonnenstudio etc. sind. Die Recherche nimmt einige Zeit in Anspruch, sodass er die Lust daran verliert und die Suche nach dem perfekten Fitnessstudio auf ein anderes Mal verlegt.
 
 
