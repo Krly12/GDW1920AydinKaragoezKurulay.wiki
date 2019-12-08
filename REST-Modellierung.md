@@ -49,9 +49,10 @@ Ressource         | Methode | Semantik                                          
 /cars/{id}        | DELETE  | Löschen eines Fahrzeugs                                          | application/json            | application/json   | 204,404,405,503                          |                          
 
 
+* 
 
+HTTP Statuscodes:
 
-HTTP Statuscodes
 Die Antwort eines RESTful Webservices beinhaltet einen HTTP Statuscode und ggf. die angeforderte Ressource.
 
 2xx: Erfolg
