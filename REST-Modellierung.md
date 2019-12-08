@@ -55,12 +55,7 @@ HTTP Statuscodes
 Die Antwort eines RESTful Webservices beinhaltet einen HTTP Statuscode und ggf. die angeforderte Ressource.
 
 2xx: Erfolg
-Code             | Beschreibung                                                                                     |
------------------|--------------------------------------------------------------------------------------------------|
-200 - OK         | Die Anfrage war erfolgreich. Die Antwort enthält je nach Anfragemethode die angeforderten Daten. |
-201 - Created    | Bestätigt das Anlegen einer Ressource.                                                           |
-204 - No Content | Bestätigt eine Änderung, liefert aber keine Daten zurück.                                        |
-                                     |                 
+
 
 
 
