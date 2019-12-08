@@ -47,3 +47,38 @@ Ressource         | Methode | Semantik                                          
 /cars/{id}        | PUT     | Aktualisiert Informationen von einem bestimmten Fahrzeug         | application/json            | application/json   | 200,204,404,409,500                      |
 /cars             | POST    | Hinzufügen eines neuen Fahrzeugs                                 | application/json            | application/json   | 201,400,500                              |
 /cars/{id}        | DELETE  | Löschen eines Fahrzeugs                                          | application/json            | application/json   | 204,404,405,503                          |                          
+
+
+
+
+HTTP Statuscodes
+Die Antwort eines RESTful Webservices beinhaltet einen HTTP Statuscode und ggf. die angeforderte Ressource.
+
+2xx: Erfolg
+Code             | Beschreibung                                                                                     |
+-----------------|--------------------------------------------------------------------------------------------------|
+200 - OK         | Die Anfrage war erfolgreich. Die Antwort enthält je nach Anfragemethode die angeforderten Daten. |
+201 - Created    | Bestätigt das Anlegen einer Ressource.                                                           |
+204 - No Content | Bestätigt eine Änderung, liefert aber keine Daten zurück.                                        |                 
+
+
+
+4xx: Client-Fehler
+
+Code                      | Beschreibung                                                                                                                           |
+--------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+400 - Bad Request         | Die Anfrage konnte vom Webservice aufgrund einer fehlerhaften Syntax nicht verstanden werden. Der Client muss die Anfrage korrigieren. |
+404 - Not Found           | Die URI ist ungültig. Sie referenziert keine Ressource.                                                                                |
+405 - Method not Allowed  | Die URI referenziert eine bekannte Ressource, aber die Methode kann auf diese Ressource nicht angewendet werden.                       |
+409 - Conflict            | Die Anfrage wurde unter einer falschen Annahmen gestellt. Bei PUT: Die Ressource wurde zwischenzeitlich geändert.                      |
+
+
+
+
+5xx:Server-Fehler
+
+
+Code                       | Beschreibung                                                                                                                           |
+---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+500 - Intenal Server Error | Ein allgemeiner Fehler im Webservice oder Server ist aufgetreten.                                                                      |
+503 - Service Unavailable  | Der Dienst ist derzeit nicht verfügbar. Dies kann aufgrund hohen Datenaufkommens oder wegen Wartungsarbeiten passieren.                |
