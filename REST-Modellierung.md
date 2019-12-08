@@ -2,6 +2,6 @@ Mitglieder
 
 Ressource | Methode | Semantik                | content-type (req) | content-type (res) | HTTP statuscodes |
 ----------|---------|-------------------------|--------------------|--------------------|------------------|
-/member   | GET     | Ruft alle Mitglieder ab |                    | Application/json   | 200 OK, 404 Not Found 
+/member   | GET     | Ruft alle Mitglieder ab |                    | Application/json   | 200 OK, 404 Not Found, 500 Internal Error 
                                                           
                                 
