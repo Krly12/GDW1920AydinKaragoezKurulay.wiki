@@ -1,3 +1,4 @@
+* REST Tabelle
 Mitglieder
 
 Ressource         | Methode | Semantik                                                  | content-type (req)          | content-type (res) | HTTP statuscodes                         |
@@ -49,9 +50,9 @@ Ressource         | Methode | Semantik                                          
 /cars/{id}        | DELETE  | Löschen eines Fahrzeugs                                          | application/json            | application/json   | 204,404,405,503                          |                          
 
 
-* 
 
-HTTP Statuscodes:
+
+* HTTP Statuscodes:
 
 Die Antwort eines RESTful Webservices beinhaltet einen HTTP Statuscode und ggf. die angeforderte Ressource.
 
