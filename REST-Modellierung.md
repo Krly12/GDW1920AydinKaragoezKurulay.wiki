@@ -4,5 +4,5 @@ Ressource | Methode | Semantik                | content-type (req) | content-typ
 ----------|---------|-------------------------|--------------------|--------------------|------------------|
 /member   | GET     | Ruft alle Mitglieder ab |                    | Application/json   | 200 OK,
                                                                                           404 Not Found, 
-                                                                                          500 Internal Error,
+                                                                                          500 Internal Err
                                 
