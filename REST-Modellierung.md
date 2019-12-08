@@ -4,9 +4,9 @@ Ressource         | Methode | Semantik                                          
 ------------------|---------|-----------------------------------------------------------|-----------------------------|--------------------|------------------------------------------|
 member            | GET     | Ruft alle Mitglieder ab                                   |                             | Application/json   | 200 OK, 404 Not Found, 500 internal error|
 member/{member_id}| GET     | ruft Informationen eines bestimmten Mitglieds ab          |                             | application/json   | 200 OK, 404, 500, 400                    |
-member/id         | PUT     | aktualisiert Informationen über einem bestimmten Mitglied | application/json            | application/json   | 200,204,404,409,500                      |
+member/id         | PUT     | aktualisiert Informationen über ein   bestimmten Mitglied | application/json            | application/json   | 200,204,404,409,500                      |
 member            | POST    | fügt ein neues Mitglied hinzu                             | application/json            | application/json   | 201, 400, 500                            |
-member/{member_id}| DELETE  | entfernt ein bestimmten Mitglied                          | application/json            | application/json   | 204, 404, 405, 503                       |
+member/{member_id}| DELETE  | entfernt ein bestimmtes Mitglied                          | application/json            | application/json   | 204, 404, 405, 503                       |
 
                        
                                                           
