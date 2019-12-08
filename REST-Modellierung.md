@@ -4,7 +4,7 @@ Ressource | Methode | Semantik                | content-type (req) | content-typ
 ----------|---------|-------------------------|--------------------|--------------------|------------------|
 /member   | GET     | Ruft alle Mitglieder ab |                    | Application/json   | 200 OK, 404 Not Found
                                                                                                                                                                                     
-/member/id|  GET    | Ruft Informationen eines bestimmten Mitglieds ab|                    | application/json   | 200 OK           |
+/member/{member_id}|  GET    | Ruft Informationen eines bestimmten Mitglieds ab|                    | application/json   | 200 OK           |
                        
                                                           
                                 
