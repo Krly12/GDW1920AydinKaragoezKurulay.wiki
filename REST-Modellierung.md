@@ -59,7 +59,8 @@ Code             | Beschreibung                                                 
 -----------------|--------------------------------------------------------------------------------------------------|
 200 - OK         | Die Anfrage war erfolgreich. Die Antwort enthält je nach Anfragemethode die angeforderten Daten. |
 201 - Created    | Bestätigt das Anlegen einer Ressource.                                                           |
-204 - No Content | Bestätigt eine Änderung, liefert aber keine Daten zurück.                                        |                 
+204 - No Content | Bestätigt eine Änderung, liefert aber keine Daten zurück.                                        |
+                                     |                 
 
 
 
