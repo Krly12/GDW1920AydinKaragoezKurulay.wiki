@@ -1,1 +1,2 @@
      | Primaryressourcen | Subressourcen | Listenressourcen | Pfadparameter | Queryparameter 
+Mitglieder | member/{member_id} | course course/{course_id} cars cars/{car_id}
