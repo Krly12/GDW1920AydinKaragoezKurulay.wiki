@@ -1,2 +1,2 @@
-  Primaryressourcen | Subressourcen | Listenressourcen | Pfadparameter | Queryparameter |
+       | Primaryressourcen | Subressourcen | Listenressourcen | Pfadparameter | Queryparameter |
 	        
