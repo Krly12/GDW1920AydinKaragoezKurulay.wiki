@@ -1,3 +1,4 @@
 |      | Primaryressourcen | Subressourcen | Listenressourcen | Pfadparameter | Queryparameter |
 |------| ----------------- | ------------- |----------------- | ------------- | -------------- | 
-| Mitarbeiter | member/{member_id} | /member/ | {member_id} | ?vorname=Tom&nachname=Jakubassa |
+| Mitglieder | member/{member_id} | /member/ | {member_id} | ?vorname=Tom&nachname=Jakubassa |
+| Mitarbeiter | trainer/{trainer_id} | courses, courses/{course_id} | /employees/ | {employee_id} | ?vorname=Tina&nachname=Mai |
