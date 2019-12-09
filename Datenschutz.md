@@ -1,4 +1,4 @@
-`**Google Maps**`
+**Google Maps**
 
 Google gehört zu den größten Datensammlern im Web. 
 Jeder digitale Schritt wird ausgezeichnet und ausgewertet, es ist nicht relevant ob die Nutzer damit einverstanden ist. 
