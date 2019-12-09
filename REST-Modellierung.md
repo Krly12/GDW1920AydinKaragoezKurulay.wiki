@@ -19,8 +19,8 @@ Ressource         | Methode | Semantik                                          
 /employees        | GET     | Abrufen nach Informationen von allen Mitarbeitern (Trainern) |                             | application/json   | 200,404,400,500                          |
 /employees/{employee_id}   | GET     | Abfrage nach Informationen eines bestimmten Mitarbeiters     |                             | application/json   | 200,404,400,500                          |
 /employees/{employee_id}   | PUT     | Aktualisieren der Informationen eines bestimmten Mitarbeiters| application/json            | application/json   | 200,204,404,409,500                      |
-/employee         | POST    | Hinzufügen eines neuen Mitarbeiters                          | application/json            | application/json   | 201,400,500                              |
-/employee/{employee_id}    | DELETE  | Entfernen eines bestimmten Mitarbeiters                      | application/json            | application/json   | 204,404,405,503                          |
+/employees         | POST    | Hinzufügen eines neuen Mitarbeiters                          | application/json            | application/json   | 201,400,500                              |
+/employees/{employee_id}    | DELETE  | Entfernen eines bestimmten Mitarbeiters                      | application/json            | application/json   | 204,404,405,503                          |
                        
 
 
