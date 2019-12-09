@@ -1,0 +1,35 @@
+
+**   Google Maps Routes  **
+//Beschreibung//
+Die Route zeigt den Nutzern mit umfassenden Daten und Verkehrsinformationen in Echtzeit den besten Web zum nächst gelegenen Flexx Studio zu gelangen. 
+
+//Exit-Kriterien//
+Die Route die gefahren werden kann wird angezeigt 
+
+//Fail-Kriterien //
+Die Daten können von der API nicht angezeigt werden 
+-> Route wird somit nicht angezeigt 
+
+//Fallback//
+Möglichst andere API’s suchen 
+
+
+
+
+
+  ** Google Maps Places **
+
+//Beschreibung //
+Places hilft den Nutzern mit umfassenden Standortdaten die nächst gelegenen Fitnessstudio Flexx zu finden
+-> Ort zu finden 
+
+
+//Exit- Kriterien //
+Die Standorte der anderen Studios werden mit ihren Daten angezeigt 
+
+//Fail-Kriterien //
+Die Daten/Orte von der API können nicht angezeigt werden
+-> keine Studios somit Orte  werden angezeigt 
+
+//Fallback//
+Möglichst andere API’s anzeigen 
