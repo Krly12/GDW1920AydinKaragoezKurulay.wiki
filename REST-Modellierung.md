@@ -86,3 +86,6 @@ Code                       | Beschreibung                                       
 ---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
 500 - Intenal Server Error | Ein allgemeiner Fehler im Webservice oder Server ist aufgetreten.                                                                      |
 503 - Service Unavailable  | Der Dienst ist derzeit nicht verfügbar. Dies kann aufgrund hohen Datenaufkommens oder wegen Wartungsarbeiten passieren.                |
+
+
+
