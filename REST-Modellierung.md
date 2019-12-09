@@ -1,5 +1,5 @@
-* REST Tabelle
-# 
+#  REST Tabelle
+
 Mitglieder (Trainierende)
 
 Ressource         | Methode | Semantik                                                  | content-type (req)          | content-type (res) | HTTP statuscodes                         |
@@ -53,7 +53,7 @@ Ressource         | Methode | Semantik                                          
 
 
 
-* HTTP Statuscodes:
+# HTTP Statuscodes:
 
 Die Antwort eines RESTful Webservices beinhaltet einen HTTP Statuscode und ggf. die angeforderte Ressource.
 
@@ -88,7 +88,7 @@ Code                       | Beschreibung                                       
 503 - Service Unavailable  | Der Dienst ist derzeit nicht verfügbar. Dies kann aufgrund hohen Datenaufkommens oder wegen Wartungsarbeiten passieren.                |
 
 
-* Die REST Prinzipien (Constrains):
+#  Die REST Prinzipien (Constrains):
 
 REST wird charakterisiert durch 5 Prinzipien, auch constrains genannt. Wenn ein Interface diese Rest constrains erfüllt, bezeichnet man es als restful. Um eine Rest-konforme Architektur zu erhalten, sind wir diesen Rest Prinzipien befolgt.
 
