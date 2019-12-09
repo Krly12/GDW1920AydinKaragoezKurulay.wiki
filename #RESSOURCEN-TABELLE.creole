@@ -1,35 +1,11 @@
 
 
-Primaryressourcen 
-Subressourcen 
-Listenressourcen 
-Pfadparameter
-Queryparameter 
-Mitglieder
-Members / {member_id}
-Course course/ {course_id}
+	Primaryressourcen 	Subressourcen 	Listenressourcen 	Pfadparameter	Queryparameter 
+Mitglieder	Members / {member_id}	Course course/ {course_id}
 Cars
-cars/{cars_id}
-/members/
-{member_id}
-?vorname= Tom &nachname=Jakubassa 
+cars/{cars_id}	/members/	{member_id}	?vorname= Tom &nachname=Jakubassa 
 
-Mitarbeiter
-Trainer / {trainer_id } 
-Course course / {course_id}
-/employees/
-{employee_id}
-?Vorname=Tina&nachname=Mai
-Kurse 
-Courses / {course_id}
-Trainer  trainer/ {trainer_id}
-/courses/
-{course_id}
-?Kurse=Zumba&Uhrzeit=1Uhr
-Fahrzeuge 
-
- cars{cars_id}
-
-/cars/
-{car_id}
-?Marke=VW&Model=Golf 
+Mitarbeiter	Trainer / {trainer_id } 	Course course / {course_id}	/employees/	{employee_id}	?Vorname=Tina&nachname=Mai
+Kurse 	Courses / {course_id}	Trainer  trainer/ {trainer_id}	/courses/	{course_id}	?Kurse=Zumba&Uhrzeit=1Uhr
+Fahrzeuge 	
+ cars{cars_id}		/cars/	{car_id}	?Marke=VW&Model=Golf 
