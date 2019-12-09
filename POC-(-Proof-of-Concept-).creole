@@ -23,6 +23,14 @@ Möglichst andere API’s suchen
 
 
 
+
+
+
+
+
+
+
+
   ** Google Maps Places **
 
 //Beschreibung: //
