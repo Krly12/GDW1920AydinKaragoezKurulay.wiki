@@ -1,6 +1,7 @@
 ## APIs:
-Google Places: https://developers.google.com/places/web-service/intro
-Google Routes: https://developers.google.com/maps/documentation/directions/start
+* Google Places: https://developers.google.com/places/web-service/intro
+
+* Google Routes: https://developers.google.com/maps/documentation/directions/start
 
 
 
