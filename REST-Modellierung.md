@@ -1,5 +1,6 @@
 * REST Tabelle
-Mitglieder
+
+Mitglieder (Trainierende)
 
 Ressource         | Methode | Semantik                                                  | content-type (req)          | content-type (res) | HTTP statuscodes                         |
 ------------------|---------|-----------------------------------------------------------|-----------------------------|--------------------|------------------------------------------|
