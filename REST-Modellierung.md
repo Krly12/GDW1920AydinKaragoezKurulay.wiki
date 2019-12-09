@@ -88,4 +88,17 @@ Code                       | Beschreibung                                       
 503 - Service Unavailable  | Der Dienst ist derzeit nicht verfügbar. Dies kann aufgrund hohen Datenaufkommens oder wegen Wartungsarbeiten passieren.                |
 
 
+* Die REST Prinzipien (Constrains):
+
+REST wird charakterisiert durch 5 Prinzipien, auch constrains genannt. Wenn ein Interface diese Rest constrains erfüllt, bezeichnet man es als restful. Um eine Rest-konforme Architektur zu erhalten, sind wir diesen Rest Prinzipien befolgt.
+
+1. Adressierbrkeit: Jede Ressource lässt sich mit einer eindeutigen Unique Ressource Identifiers (kurz URI) identifizieren.
+
+2. Repräsentation: Man sieht für jede Ressource eine oder mehrere Repräsentationen vor, die über das Web übertragen werden können. Das können XML, -JSON oder andere Datenstrukturen sein. In unseren Fall nutzen wir die JSON Datenstruktur.
+
+3. Zustandlosigkeit: Der Zustand eines Dialoges wird nicht auf dem Server gespeichert. Bei jeder Anfrage werden sämtliche erforderliche Informationen erneut mitgesendet.
+
+4. allgemeingültige Operationen: Für alle Ressourcen wird ein gleichermaßen gültiger Satz von Operationen definiert. Dies sind die CRUD-Operationen: schaffen, lesen, ändern und löschen einer Ressource. Sie gelten für alle Ressourcen gleichermaßen und wurden bei allen verwendet.
+
+5. Hypermedia: Mit der Repräsentationen einer Ressource werden auch Links auf andere Ressourcen geliefert, die für den weiteren Ablauf des Dialogs wichtig sind.
 
