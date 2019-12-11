@@ -10,7 +10,7 @@ Version 1 wurde verbessert, weil uns ein paar Denkfehler aufgefallen sind wie z.
 
 Version2 
 
-(https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/9#issuecomment-564656166)
+https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/9#issuecomment-564656166
 
 
 
@@ -34,16 +34,18 @@ sub: members/{member_id} = möchte wissen, wer sich in dem Kurs anmeldet
 
 pub: employees/{employee_id} = publiziert den Trainer, der ein Kurs leitet 
 
-sub: members/{member_id} = möchte erfahren wer sich in einem Kurs angemeldet hat
+sub: members/{member_id} = macht sub auf members/{member_id}, damit er weiß wer sich für ein Kurs anmeldet
 
 
 ## members:
 
 pub: members/{member_id} = publiziert ein Mitglied der sich anmeldet
 
-sub: course = möchte wissen welche Kurse angeboten werden
+sub: course = interessiert sich für alle angebotenen Kurse
 
-sub: course/{course_id} = möchte wissen, welche Fahrzeuge noch reserviert werden können
+sub: course/{course_id} = interessiert sich für einen bestimmten Kurs (für einen der noch freie Plätze hat)
+
+sub: cars/{car_id} = möchte wissen, welche Fahrzeuge noch reserviert werden können
 
 sub: employees/{employee_id} = möchte wissen, welcher Trainer ein Kurs leitet
 
