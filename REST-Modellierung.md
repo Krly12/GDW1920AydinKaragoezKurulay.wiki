@@ -4,8 +4,8 @@ Mitglieder (Trainierende)
 
 Ressource         | Methode | Semantik                                                  | content-type (req)          | content-type (res) | HTTP statuscodes                         |
 ------------------|---------|-----------------------------------------------------------|-----------------------------|--------------------|------------------------------------------|
-members            | GET     | Ruft alle Mitglieder ab                                   |                             | Application/json   | 200 OK, 404 Not Found, 500 internal error|
-members/{member_id}| GET     | ruft Informationen eines bestimmten Mitglieds ab          |                             | application/json   | 200 OK, 404, 500, 400                    |
+members            | GET     | Ruft alle Mitglieder ab                                   |                             | Application/json   | 200 , 404 , 500 |
+members/{member_id}| GET     | ruft Informationen eines bestimmten Mitglieds ab          |                             | application/json   | 200 , 404, 500, 400                    |
 members/{member_id}         | PUT     | aktualisiert Informationen über ein   bestimmten Mitglied | application/json            | application/json   | 200,204,404,409,500                      |
 members            | POST    | fügt ein neues Mitglied hinzu                             | application/json            | application/json   | 201, 400, 500                            |
 members/{member_id}| DELETE  | entfernt ein bestimmtes Mitglied                          | application/json            | application/json   | 204, 404, 405, 503                       |
