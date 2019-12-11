@@ -47,7 +47,7 @@ sub: course/{course_id} = interessiert sich für einen bestimmten Kurs (für ein
 
 sub: cars/{car_id} = möchte wissen, welche Fahrzeuge noch reserviert werden können
 
-sub: employees/{employee_id} = möchte wissen, welcher Trainer ein Kurs leitet
+sub: employees/{employee_id} = interessiert sich für einen bestimmten Kurstrainer
 
 
 
