@@ -1,7 +1,7 @@
-Use Case 
+##Use Case 
 
 
-Use Case: 1 Kursanmeldung 
+* Use Case: 1 Kursanmeldung 
 Goal in Context: Der Nutzer meldet sich an
 Preconditions: Der Nutzer ist schon angemeldet 
 Sucess end conditions: Der Nutzer wird erfolgreich angemeldet 
@@ -14,7 +14,7 @@ Der Nutzer wählt einen Kurs aus
 Der Nutzer trägt deine User ID ein, in das dafür vorgesehene Feld 
 Der Nutzer gibt seine klickt auf anmelden
 
-Use Case: 1 Kursabmeldung  
+* Use Case: 1 Kursabmeldung  
 Goal in Context: Der Nutzer meldet sich ab
 Preconditions: Der Nutzer ist nie angemeldet gewesen 
 Sucess end conditions: Der Nutzer wird erfolgreich abgemeldet 
@@ -28,7 +28,7 @@ Der Nutzer klickt auf das vorgesehene Feld Abmelden
 
 
 
-Use Case: 1 Auto Verfügbarkeit 
+* Use Case: 1 Auto Verfügbarkeit 
 Goal in Context: der Nutzer reserviert ein Auto 
 Preconditions: Der Nutzer hat schon reserviert 
 Sucess end conditions: Der Nutzer hat erfolgreich reserviert 
@@ -44,7 +44,7 @@ Der Nutzer klickt auf reservieren
 
 
 
-Use Case: 1 Kurssuche 
+* Use Case: 1 Kurssuche 
 Goal in Context: Der Nutzer sucht Kurs
 Preconditions: Der Nutzer findet 
 Sucess end conditions: Der Nutzer wird bei Suche erfolgreich 
