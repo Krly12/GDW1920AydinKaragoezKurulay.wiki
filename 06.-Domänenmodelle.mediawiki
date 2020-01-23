@@ -1,11 +1,15 @@
 Version 1.0:
 [https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/5#issue-516884987](https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/5#issue-516884987)
 
+* das Domänenmodell wurde geändert, da wir unsere Idee verändert haben
+
 Version 2.0:
 ![](https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/5#issuecomment-552391786)
 
 Version3.0:
 ![](https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/5#issuecomment-552391965)
+
+* Version 2.0 und 3.0 wurden verbessert, weil es viel zu wenige Entitäten gab und wir uns nur auf unsere Idee beschränkt hatten, und der Sinn eines Domänenmodells es ist die Domäne als ganzes zu betrachten und alle ihre Entitäten aufzuschreiben und miteinander in Beziehung zubringen.
 
 Version4.0:
 https://github.com/Krly12/GDW1920AydinKaragoezKurulay/issues/5#issuecomment-562204039
