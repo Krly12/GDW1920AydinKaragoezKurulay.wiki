@@ -1,7 +1,5 @@
 ## APIs:
-* Google Places: https://developers.google.com/places/web-service/intro
-
-* Google Routes: https://developers.google.com/maps/documentation/directions/start
+* OpenStreetMap Routes:
 API Key: e596b339-ec64-4aeb-b6cc-efdd466521cd
 
 
