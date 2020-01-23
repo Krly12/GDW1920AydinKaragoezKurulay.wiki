@@ -6,4 +6,3 @@
 | Fahrzeuge | cars/{car_id} |   | /cars/ | {car_id} | ?Marke=VW&Model=Golf |
 
 
-
